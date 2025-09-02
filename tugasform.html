@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULIR</title>
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #9face6);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    form {
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      width: 380px;
+      border: 2px solid #e0e0e0;
+      animation: fadeIn 1s ease;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+      font-size: 24px;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 6px;
+      color: #444;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    input[type="text"]:focus,
+    input[type="date"]:focus,
+    input[type="email"]:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #74b9ff;
+      box-shadow: 0 0 8px rgba(116,185,255,0.6);
+      outline: none;
+    }
+
+    .gender {
+      margin-bottom: 15px;
+    }
+
+    .gender input {
+      margin-right: 5px;
+    }
+
+    input[type="file"] {
+      margin-bottom: 15px;
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      background: #74b9ff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      color: #fff;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    input[type="reset"] {
+      background: #d63031;
+    }
+
+    input[type="submit"]:hover {
+      background: #0984e3;
+    }
+
+    input[type="reset"]:hover {
+      background: #c0392b;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+
+</head>
+<body>
+    <form action="login.html" method="post">
+        <fieldset>
+        <legend>Login Form</legend>
+
+        <p>
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username" required placeholder="username..."/>
+        </p>    
+        <p>
+            <label for="NISN/NIS">NISN/NIS:</label><br>
+            <input type="text" id="NISN/NIS" name="NISN/NISN" required placeholder="NISN/NIS..."/>
+        </p>
+        <p> 
+           <label>Jenis Kelamin:</label>
+    <div class="gender">
+      <input type="radio" name="jk"> Laki-laki
+      <input type="radio" name="jk"> Perempuan
+    </div>
+        </p>
+        <p>
+            <label for="Tempat Lahir">Tempat Lahir:</label><br>
+            <input type="text" id="Tempat Lahir" name="Tempat Lahir" required placeholder="Tempat Lahir..."/>  
+        </p>
+        <p>
+            <label for="Tanggal Lahir">Tanggal Lahir:</label><br>
+            <input type="date" id="Tanggal Lahir" name="Tanggal Lahir" required placeholder="Tanggal Lahir..."/>
+        </p>
+        <p>
+            <label for="Alamat">Alamat:</label><br>
+           <textarea name="message" rows="10" cols="20" placeholder="Masukkan Alamat Anda di sini..." required></textarea>
+        </p>
+        <p>
+            <label for="NO Telepon">NO Telepon</label><br>
+            <input type="tel" id="NO Telepon" name="NO Telepon" pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}">
+        </p>
+        <p>
+            <label for="email">Enter your email:</label><br>
+            <input type="email" id="email" name="email">
+        </p>
+        <p>
+            <label>Jurusan Yang DiPilih:</label><br>
+            <select name="Jurusan" id="Jurusan">
+                <option value="Rekayasa Perangkat Lunak">Rekayasa Perangkat Lunak</option>
+                <option value="Teknik Komputer Jaringan">Teknik Komputer Jaringan</option>
+                </select>
+        </p>
+        <p>
+            <label>Foto</label><br>
+            <input type="file" id="Foto" name="Foto" accept="image/*">
+        </p>
+        <P>
+            <div class="input-group"><br>
+                <input type="submit" name="submit" value="Kirim" class="submit-btn"/>
+                <input type="reset" value="Reset" class="submit-btn"/>
+            </div>
+        </P>
+        </fieldset>
+        </form>
+</body>
+</html>
